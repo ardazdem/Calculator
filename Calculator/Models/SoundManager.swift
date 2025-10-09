@@ -15,7 +15,7 @@ class SoundManager {
     var swingStyle: SwingStyle = .none  // Selected swing style
     
     private var noteDuration: TimeInterval {
-        return 30.0 / bpm
+        return 60.0 / bpm
     }
 
     private func swingAdjustedDuration(for index: Int) -> TimeInterval {
