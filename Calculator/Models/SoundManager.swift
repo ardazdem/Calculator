@@ -11,8 +11,8 @@ class SoundManager {
     private var audioPlayer: AVAudioPlayer?
     private var isPlayingSequence: Bool = false
 
-    var bpm: Double = 120  // Beats per minute
-    var swingStyle: SwingStyle = .none  // Selected swing style
+    var bpm: Double = 120
+    var swingStyle: SwingStyle = .none 
     
     private var noteDuration: TimeInterval {
         return 60.0 / bpm
